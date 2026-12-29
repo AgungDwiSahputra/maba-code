@@ -6,7 +6,7 @@ dikembangkan di Windows.
 ## Perintah
 - Tes (offline, tanpa jaringan): `python -m unittest discover -s tests -t .`
 - Jalankan: `python -m maba_code` atau `maba.cmd` · diagnosis: `python -m maba_code --doctor`
-- Tes nyata ke Bedrock hanya lewat `--doctor` atau `-p "..."` (memakai profile `agung`, biaya kecil).
+- Tes nyata ke Bedrock hanya lewat `--doctor` atau `-p "..."` (memakai profile AWS lokal, biaya kecil).
 
 ## Versi & catatan rilis
 - Versi sekarang **0.3.0**. Naikkan di `maba_code/__init__.py` **dan** `pyproject.toml` (dijaga `VersionTests`), lalu catat

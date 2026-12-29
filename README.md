@@ -11,18 +11,18 @@ dokumentasi publik; lihat [`docs/REA-LAPORAN.md`](docs/REA-LAPORAN.md) untuk buk
   memori otomatis, dan `web_fetch`. Semuanya ditegakkan oleh harness yang sama (izin deny → ask → allow).
 - **Antarmuka (v0.3):** status kerja agen real-time, dialog izin yang menjelaskan dampak, ringkasan akhir giliran,
   toolbar adaptif, `/status`, dan pratinjau UI tanpa model (lihat [Pengalaman pemakaian](#pengalaman-pemakaian)).
-- **Kredensial tersembunyi:** memakai profile AWS lokal `agung` (`--profile agung` adalah default). Kunci tidak
+- **Kredensial tersembunyi:** memakai profile AWS lokal (`--profile <nama>` atau `MABA_PROFILE`). Kunci tidak
   pernah dibaca, ditulis, atau ditampilkan oleh MABA Code; boto3 memuatnya sendiri dari profile.
 
 ## Mulai cepat
 
 ```powershell
-cd "D:\Workspace Agung\MABA"
+cd C:\path\ke\maba-code
 python -m maba_code --doctor        # uji profile → kredensial → STS → model (aman, tidak mencetak kunci)
 
-cd D:\proyek\saya                    # masuk ke proyek yang ingin dikerjakan
-& "D:\Workspace Agung\MABA\maba.cmd"                                 # sesi interaktif
-& "D:\Workspace Agung\MABA\maba.cmd" -p "jelaskan arsitektur proyek ini"   # sekali jalan
+cd C:\path\ke\proyek                 # masuk ke proyek yang ingin dikerjakan
+& "C:\path\ke\maba-code\maba.cmd"                                 # sesi interaktif
+& "C:\path\ke\maba-code\maba.cmd" -p "jelaskan arsitektur proyek ini"   # sekali jalan
 ```
 
 Opsional: `pip install -e .` di folder MABA agar perintah `maba` tersedia global.
@@ -123,7 +123,7 @@ Aturan evaluasi: **deny → ask → allow**; allow tidak bisa membatalkan deny. 
 
 ```json
 {
-  "profile": "agung",
+  "profile": "nama-profile",
   "model": "luna",
   "contextWindow": 256000,
   "permissions": {

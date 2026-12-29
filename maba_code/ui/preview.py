@@ -88,7 +88,7 @@ def render_all(ui: TerminalUI) -> None:
     settings.warnings = ["Kunci 'hooks' di settings proyek diabaikan (tidak dipercaya)."]
     _section(ui, "1. Banner awal")
     ui.banner(
-        settings, Path("D:/Workspace Agung/MABA"), "default", "20261018-101530-ab12", False,
+        settings, Path("C:/path/ke/maba-code"), "default", "20261018-101530-ab12", False,
         notes=[("info", "Belum ada MABA.md di proyek ini: ketik /init agar agen memahami proyek Anda."),
                ("warn", "ripgrep (rg) tidak ditemukan: pencarian teks memakai mode Python yang lebih lambat.")],
     )
@@ -157,7 +157,7 @@ def render_all(ui: TerminalUI) -> None:
     _section(ui, "10. Panel error")
     ui.error(
         "Kredensial AWS kosong atau kedaluwarsa",
-        "Jika memakai SSO: `aws sso login --profile agung`; jika tidak, perbarui kredensial profile tersebut.",
+        "Jika memakai SSO: `aws sso login --profile nama-profile`; jika tidak, perbarui kredensial profile tersebut.",
         session=True,
     )
 
